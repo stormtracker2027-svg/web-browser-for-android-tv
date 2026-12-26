@@ -1,0 +1,6 @@
+{
+  "name": "Lumen TV",
+  "description": "Premium Android TV web browser with a silky-smooth virtual cursor, Silk-inspired living-room interface, and built-in AI assistance.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
